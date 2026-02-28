@@ -1,0 +1,14 @@
+{
+    "main": "index.html",
+    "pluginName": "MP4 Explorer",
+    "logo": "logo.png",
+    "features": [
+        {
+            "code": "mp4explorer",
+            "explain": "Open mp4 explorer",
+            "cmds": [
+                "mp4explorer"
+            ]
+        }
+    ]
+}
